@@ -1,24 +1,16 @@
-👋 Welcome to my GitHub profile!
+# Martín Pielvitori
 
-[![Personal Site](https://img.shields.io/badge/Personal%20Site-grey?logo=github&style=flat-square&link=http://mpielvitori.github.io)](http://mpielvitori.github.io)
-[![GitLab](https://img.shields.io/badge/GitLab-grey?logo=gitlab&style=flat-square&link=https://gitlab.com/mpielvitori)](https://gitlab.com/mpielvitori)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=flat-square&link=https://www.linkedin.com/in/mpielvitori)](https://www.linkedin.com/in/mpielvitori)
+**Software Architect | Senior Software Engineer**
+Node.js / TypeScript · Python · AI Agents · MCP
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=mpielvitori&theme=dracula&hide_border=true&short_numbers=true)](https://git.io/streak-stats)
+Hands-on architect with 20+ years in software development: microservices, DevOps and technical leadership of distributed teams.
 
-### 💬 __"It's not what you achieve, it's what you overcome. That's what defines your career" Carlton Fisk__
-<!--
-[![stats](https://github-readme-stats.vercel.app/api?username=mpielvitori&theme=gruvbox&show_icons=true&hide_border=true)](https://github.com/mpielvitori)
-**mpielvitori/mpielvitori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔧 Building APIs, MCP tools and multi-agent workflows
+- 🚀 Finishing two AI-assisted personal projects: a market analysis platform and a POS system
+- 🎓 [Claude Certified Architect – Foundations](https://www.credly.com/badges/946ba4de-9c4e-41db-b32a-41f1a1997268/public_url)
 
-Here are some ideas to get you started:
+**Stack:** TypeScript · Python · AWS · Kubernetes · Terraform · PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://mpielvitori.github.io) · [LinkedIn](https://www.linkedin.com/in/mpielvitori) · [GitLab](https://gitlab.com/mpielvitori)
+
+> *"It's not what you achieve, it's what you overcome. That's what defines your career."* — Carlton Fisk
